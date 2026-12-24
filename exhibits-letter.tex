@@ -1,0 +1,48 @@
+% An example for the exhibits package: a petition letter with its list of exhibits first
+% and two divider pages. LPPL 1.3c or later. Every name and figure in it is made up.
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[T1]{fontenc}\usepackage{lmodern}\fi
+\usepackage{array}
+\usepackage[numbering=arabic]{exhibits}
+\usepackage[hidelinks]{hyperref}
+\setlength\parindent{0pt}
+\setlength\parskip{8pt}
+
+% In any order: the letter decides the numbers.
+\newexhibit{cv}{Curriculum vitae and list of publications}
+\newexhibit{plan}{Signed plan for the next five years of the work}
+\newexhibit{reviews}{Confirmations of completed peer reviews from four journals}
+\newexhibit{letters}{Letters from three experts, with their curricula vitae}
+\newexhibit{citing}{The independent papers that cite the work, with the passages marked}
+
+\begin{document}
+Dear Officer:
+
+I ask to be classified as an individual of extraordinary ability in the sciences. The exhibits are listed first, in the order this letter names them.
+
+\begin{center}
+\renewcommand\arraystretch{1.25}
+\begin{tabular}{|l|p{0.76\textwidth}|}\hline
+\textbf{Exhibit} & \textbf{Document} \\ \hline
+\foreachexhibit{#1 & #2 \\ \hline}
+\end{tabular}
+\end{center}
+
+\section*{Judging the work of others}
+I completed 41 reviews for four journals (\exhibit{reviews}). Two editors confirm that I was asked again after the first (\exhibit[pp.~3 and~7]{reviews}).
+
+\section*{Contributions of major significance}
+Independent groups in eleven countries built on the method (\exhibit{citing}). Three experts who have never worked with me describe what it changed (\exhibit[p.~2]{letters}). \exhibits{letters,citing} should be read together.
+
+\section*{Continuing the work}
+The plan is signed and dated (\exhibit{plan}). The record behind it is in \exhibit{cv}.
+
+Sincerely,
+
+A.~Researcher
+
+\exhibitdivider{reviews}
+\exhibitdivider{citing}
+\end{document}
