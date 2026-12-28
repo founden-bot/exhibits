@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{exhibits}
+\usepackage{hyperref}
+\newexhibit{alpha}{First}
+\newexhibit{beta}{Second}
+\newexhibit{gamma}{Third}
+\newexhibit{test4}{Extra}
+\newexhibit{test5}{Extra}
+\newexhibit{test6}{Extra}
+\newexhibit{test7}{Extra}
+\newexhibit{test8}{Extra}
+\newexhibit{test9}{Extra}
+\newexhibit{test10}{Extra}
+\newexhibit{test11}{Extra}
+\newexhibit{test12}{Extra}
+\begin{document}
+\tableofcontents
+\section{See \exhibits{alpha,beta}}
+\section{One \exhibits{ beta }}
+\section{Reverse \exhibits*{gamma,beta,alpha}}
+\section{With locator \exhibit[page 3]{alpha}}
+\exhibitsetup{plural=Anlagen,numbering=Roman,last-separator={ und }}
+\section{Order \exhibits{ beta, gamma,alpha }}
+\exhibitsetup{plural=Exhibits,numbering=arabic,last-separator={ and }}
+\exhibits{test4,test5,test6,test7,test8,test9,test10,test11,test12}
+\section{Twelve \exhibits{test12,test4, alpha,test10}}
+\section{Repeated \exhibits{test12,test4,test12}}
+\listofexhibits
+\end{document}

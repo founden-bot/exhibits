@@ -1,6 +1,6 @@
 # exhibits
 
-Exhibits numbered in the order a text first names them. Version 1.0, 2026-12-25.
+Exhibits numbered in the order a text first names them. Version 1.1, 2026-12-28.
 
 A petition, a brief or a complaint names its exhibits as it goes. This package gives each exhibit a key and a description. The text names the key, and the numbers, the list of exhibits and the divider pages follow from the text. Move a paragraph and everything renumbers.
 
@@ -21,7 +21,7 @@ Here the reviews are Exhibit 1 and the curriculum vitae is Exhibit 2, whatever t
 - `\exhibitdivider{key}` makes the page in front of an exhibit.
 - The package warns about an exhibit the text never names.
 - The word, the numbering style and the separators are options, so it also serves annexes, Anlagen or pièces.
-- With hyperref, each number links to its exhibit.
+- With hyperref, each number links to its exhibit. Both `\exhibit` and `\exhibits` print numbers in PDF bookmarks after a rerun.
 
 It needs LaTeX of June 2021 or later and works with pdfLaTeX, XeLaTeX and LuaLaTeX.
 
@@ -37,8 +37,8 @@ To install by hand, put `exhibits.sty` where LaTeX finds it, for example beside 
 
 ## Licence
 
-Copyright 2026 Frontier (<https://frontierresearch.co>), hello@frontierresearch.co
+Copyright 2026 Frontier, hello@frontierresearch.co
 
 This material is subject to the LaTeX Project Public License 1.3c or later: <https://www.latex-project.org/lppl.txt>. It has the status "maintained", and the current maintainer is Frontier.
 
-Written with an AI coding assistant for the free petition letters at <https://frontierresearch.co/eb1a-niw-citations/petition-template>. Reports and requests: <https://github.com/founden-bot/exhibits/issues>
+Written with an AI coding assistant. Send bug reports and requests to hello@frontierresearch.co.

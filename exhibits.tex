@@ -16,7 +16,7 @@
 \setlength\parindent{0pt}\setlength\parskip{6pt plus 2pt}
 \title{The \textsf{exhibits} package\\[4pt]\large Exhibits numbered in the order a text first names them}
 \author{Frontier\\\href{mailto:hello@frontierresearch.co}{hello@frontierresearch.co}}
-\date{Version 1.0, 2026-12-25}
+\date{Version 1.1, 2026-12-28}
 \begin{document}
 \maketitle
 
@@ -106,7 +106,7 @@ For a French or a German text:
 
 \section{What is counted, and when}
 
-An exhibit is named where the text is set, footnotes, captions and section titles included. The copy of a title in the table of contents does not count. If a title that names an exhibit also goes into the PDF bookmarks, load \textsf{hyperref} as usual: the bookmark shows the number.
+An exhibit is named where the text is set, footnotes, captions and section titles included. The copy of a title in the table of contents does not count. If a title that names an exhibit also goes into the PDF bookmarks, load \textsf{hyperref} as usual. After rerunning \LaTeX, both \cs{exhibit} and \cs{exhibits} show the numbers in the bookmark. For example, if the text first mentions the reviews and then the CV, \cs{exhibits}\texttt{\{cv,reviews\}} produces Exhibits 1 and 2. Use the starred forms for numbers alone.
 
 An exhibit that is declared but never named takes a number after all the others, and the package warns about it: a reader who finds a document in the file that no sentence points to does not know what it proves.
 
@@ -116,10 +116,9 @@ An undeclared key prints ?? and a warning.
 
 \LaTeX\ of June 2021 or later, with any engine. The package loads \textsf{l3keys2e} on formats before June 2022 and nothing else.
 
-\section{Where it comes from}
-
-The package was written for the petition letters that researchers file with U.S.\ Citizenship and Immigration Services, where dozens of exhibits move with every draft. Blank letters in \LaTeX\ and Word, with the rule behind each part, are at \url{https://frontierresearch.co/eb1a-niw-citations/petition-template}. Nothing in the package is particular to them.
-
-Reports and requests: \url{https://github.com/founden-bot/exhibits/issues}. The package was written with an AI coding assistant and tested with pdf\LaTeX, Xe\LaTeX\ and Lua\LaTeX.
+\section{Maintenance}
+Frontier maintains this package. Send bug reports or requests to
+\href{mailto:hello@frontierresearch.co}{hello@frontierresearch.co}.
+The package was written with an AI coding assistant and tested with pdf\LaTeX, Xe\LaTeX\ and Lua\LaTeX.
 
 \end{document}
