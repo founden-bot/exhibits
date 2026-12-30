@@ -33,7 +33,7 @@ It needs LaTeX of June 2021 or later and works with pdfLaTeX, XeLaTeX and LuaLaT
 - `exhibits.pdf`, `exhibits.tex`: the documentation
 - `exhibits-letter.pdf`, `exhibits-letter.tex`: an example letter
 
-To install by hand, put `exhibits.sty` where LaTeX finds it, for example beside your document.
+Published on CTAN at <https://ctan.org/pkg/exhibits> (included in TeX Live and MiKTeX as `exhibits`). To install by hand, put `exhibits.sty` where LaTeX finds it, for example beside your document.
 
 ## Licence
 
